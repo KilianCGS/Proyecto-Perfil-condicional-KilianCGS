@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Generador de Avatares RPG</title>
+
+ 
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/background.css">
+</head>
+
+<body>
+  <div class="main-container">
+
+  
+    <aside class="character-panel">
+      <h2>Fondos</h2>
+      <div class="btn-row">
+        <button class="pixel-btn" data-bg="img/backgroundchurch.png" onclick="changeBackground(this)">Iglesia</button>
+        <button class="pixel-btn" data-bg="img/backgroundtabern.jpg" onclick="changeBackground(this)">Taberna</button>
+        <button class="pixel-btn" data-bg="img/backgroundforest.png" onclick="changeBackground(this)">Bosque</button>
+      </div>
+
+      <h2>Personaje</h2>
+      <button id="toggleCharacter" class="big-btn" onclick="toggleCharacter()">Cambiar a Mago</button>
+
+      <h2>Equipo disponible</h2>
+      <div class="equip-options" id="equipOptions"></div>
+
+      <h2>Estadísticas (15 puntos)</h2>
+      <div id="stats">
+        <div class="stat">
+          <label class="stat-label health">Salud</label>
+          <div class="stat-control">
+            <button class="arrow-btn decrease" onclick="changeStat('health', -1)">&lt;</button>
+            <span id="val-health">0</span>
+            <button class="arrow-btn increase" onclick="changeStat('health', 1)">&gt;</button>
+          </div>
+        </div>
+
+        <div class="stat">
+          <label class="stat-label mana">Maná</label>
+          <div class="stat-control">
+            <button class="arrow-btn decrease" onclick="changeStat('mana', -1)">&lt;</button>
+            <span id="val-mana">0</span>
+            <button class="arrow-btn increase" onclick="changeStat('mana', 1)">&gt;</button>
+          </div>
+        </div>
+
+        <div class="stat">
+          <label class="stat-label str">Fuerza</label>
+          <div class="stat-control">
+            <button class="arrow-btn decrease" onclick="changeStat('str', -1)">&lt;</button>
+            <span id="val-str">0</span>
+            <button class="arrow-btn increase" onclick="changeStat('str', 1)">&gt;</button>
+          </div>
+        </div>
+
+        <div class="stat">
+          <label class="stat-label int">Inteligencia</label>
+          <div class="stat-control">
+            <button class="arrow-btn decrease" onclick="changeStat('int', -1)">&lt;</button>
+            <span id="val-int">0</span>
+            <button class="arrow-btn increase" onclick="changeStat('int', 1)">&gt;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="remaining-points-panel">
+        Puntos restantes: <span id="remainingPoints">15</span>
+      </div>
+    </aside>
+
+    
+    <main class="preview-wrap">
+      <section id="preview" class="preview">
+        <div class="scene">
+          <div id="characterContainer" class="character-container warrior">
+            <img id="characterImg" class="character-img" src="img/warriorbase.png" alt="personaje">
+
+           
+            <img class="equipment-img warriorsword-img" src="img/warriorsword.png" alt="Espada" style="display:none;">
+            <img class="equipment-img warrioraxe-img" src="img/warrioraxe.png" alt="Hacha" style="display:none;">
+            <img class="equipment-img warriorpolearm-img" src="img/warriorpolearm.png" alt="Lanza" style="display:none;">
+
+    
+            <img class="equipment-img wizardwand-img" src="img/wizardwand.png" alt="Varita" style="display:none;">
+            <img class="equipment-img wizardorb-img" src="img/wizardorb.png" alt="Orbe" style="display:none;">
+            <img class="equipment-img wizardcodex-img" src="img/wizardcodex.png" alt="Códice" style="display:none;">
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- JS -->
+   <script type="module" src="js/music.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+body {
+  background-image: url("../img/backgroundforest.png"); /* Bosque inicial */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center center;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+}
